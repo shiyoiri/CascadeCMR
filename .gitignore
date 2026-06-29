@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+checkpoints/
+logs/
+*.pth
+*.pt
+*.ckpt
+masks/
+*.nii.gz
+.idea/
+.vscode/
+.DS_Store
